@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of Sky Pride Aviation Hub",
+  "description": "A premium aviation training and career development platform featuring an AI-powered career assistant for aspiring pilots, engineers, and crew.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
